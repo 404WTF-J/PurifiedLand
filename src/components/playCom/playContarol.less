@@ -1,0 +1,118 @@
+.audio-player {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+  }
+  
+  .play-button {
+    width: 36px;
+    height: 36px;
+    border: none;
+    background: #2c2e2f;
+    color: white;
+    border-radius: 50%;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+  }
+  
+  .play-button:hover {
+    background: #3a5bef;
+  }
+  
+  .control-button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    background: transparent;
+    color: #333;
+    font-size: 26px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s;
+  }
+  
+  .control-button:hover {
+    color: #4a6bff;
+  }
+  
+  .progress-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 200px;
+  }
+  
+  .progress-bar {
+    flex: 1;
+    height: 4px;
+    cursor: pointer;
+    -webkit-appearance: none;
+    appearance: none;
+    background: #ddd;
+    border-radius: 2px;
+    outline: none;
+  }
+  
+  .progress-bar::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 12px;
+    height: 12px;
+    background: #4a6bff;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  
+  .time-display {
+    font-size: 12px;
+    color: #dfdfdf;
+    min-width: 80px;
+    text-align: center;
+    font-family: monospace;
+  }
+  
+  .volume-control {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    min-width: 100px;
+  }
+  
+  .volume-bar {
+    width: 80px;
+    height: 4px;
+    cursor: pointer;
+  }
+  
+  .track-info {
+    font-size: 12px;
+    color: #666;
+    margin-left: auto;
+    padding-left: 10px;
+  }
+  
+  @media (max-width: 600px) {
+    .audio-player {
+      gap: 8px;
+      padding: 8px 10px;
+    }
+    
+    .progress-container {
+      order: 1;
+      width: 100%;
+      margin-top: 8px;
+    }
+  }

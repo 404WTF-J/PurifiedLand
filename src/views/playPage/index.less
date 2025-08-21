@@ -1,0 +1,195 @@
+.loadingbox{
+    width: 100%;
+    height: 100vh;
+    background-color: #656f73;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    position: relative;
+    .loading {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+}
+.cover-img {
+  width: 100%;
+  background: linear-gradient(to right, #282a2a 0%, #656f73 100%);
+  position: relative;
+  .Play-header {
+    width: 100%;
+    height: 100px;
+    text-align: center;
+    color: rgb(210, 206, 206);
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+  .Play-header h1 {
+    margin-top: 20px;
+    font-style: italic;
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  }
+  .Play-container {
+    width: 100%;
+    height: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+  }
+  .Play-container-songslist {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    height: 100%;
+    max-width: 100%;
+    direction: ltr;
+    .showlistbox {
+      width: 800px;
+      height: 800px;
+      overflow-y:scroll;
+      .list-head {
+        width: 100%;
+        height: 50px;
+        line-height: 50px;
+        color: #bdbdbe;
+        color: #e1e1e1cc;
+        font-size: 14px;
+        overflow: hidden;
+        border-bottom: 1px solid #9696961a;
+        cursor: default;
+        position: relative;
+        .music-album {
+          position: relative;
+          display: block;
+          width: 200px;
+          float: right;
+          height: 100%;
+          word-break: keep-all;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+        .music-singer {
+          position: relative;
+          display: block;
+          width: 150px;
+          float: right;
+          height: 100%;
+          word-break: keep-all;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+        .music-song {
+          position: relative;
+          display: block;
+          width: auto;
+          margin-left: 40px;
+          margin-right: 260px;
+          height: 100%;
+        }
+      }
+      .list-item {
+        width: 100%;
+        height: 50px;
+        line-height: 50px;
+        color: #e1e1e1cc;
+        font-size: 14px;
+        overflow: hidden;
+        border-bottom: 1px solid #9696961a;
+        cursor: default;
+        position: relative;
+        .list-song {
+          position: relative;
+          display: block;
+          width: 150px;
+          float: right;
+          height: 100%;
+          word-break: keep-all;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          cursor:pointer;
+        }
+        .list-album {
+          position: relative;
+          display: block;
+          width: 200px;
+          float: right;
+          height: 100%;
+          word-break: keep-all;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          cursor:pointer;
+        }
+        .list-singer{
+          cursor:pointer;
+        }
+        .list-singer:hover{
+          border-bottom: white 1px solid;
+        }
+        .leftdistence {
+          margin-left: 30px;
+        }
+      }
+      .morebtn{
+        text-align: center;
+        line-height: 50px;
+        color: white;
+        cursor:pointer;
+      }
+      .nomore{cursor: default;}
+    }
+
+    .Play-container-lyrics {
+      width: 400px;
+      height: 100%;
+      .Cover {
+        margin: 20px auto;
+        position: relative;
+        .showsongimg {
+          position: relative;
+          width: 190px;
+          height: 190px;
+          border-radius: 10px;
+          margin: 0 auto;
+          .lyricsimg {
+            width: 100%;
+            height: 100%;
+            border-radius: 10px;
+          }
+        }
+        .coversvg {
+          position: absolute;
+          top: 0;
+          right: 70px;
+          width: 40px;
+          height: 100%;
+          background: url("../../assets/img/coverall.png");
+          background-position: -171px 516px;
+        }
+      }
+      .lyricsbox {
+        position: relative;
+        height: 450px;
+        overflow-y: auto;
+        -ms-overflow-style: none;
+
+        .lyrics {
+          width: 350px;
+          height: 100%;
+          margin: 0 auto;
+          text-align: center;
+          color: rgb(194, 191, 191);
+          padding: 0,
+        }
+      }
+      .lyricsbox::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+}
+

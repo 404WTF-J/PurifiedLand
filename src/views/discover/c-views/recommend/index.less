@@ -1,0 +1,299 @@
+.recommendBox {
+  width: 100%;
+  position: relative;
+}
+.blurbox {
+  width: inherit;
+  height: 320px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.recommendSwiperbox {
+  width: 870px;
+  margin: 0 auto;
+}
+.contentStyle {
+  height: 320px;
+  color: #fff;
+  text-align: center;
+  object-fit: fill;
+}
+.recommendSwiperimg {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+// 推荐歌单、
+.recommendSongspage {
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  padding: 20px;
+}
+.HotRecommendBox,
+.newAlbumBox,
+.billBox {
+  font-size: 14px;
+}
+.HotRecommendTitle,
+.HotRecomTitleftBox,
+.newAlbumTitle,
+.newAlbumTitleLeft,
+.billTitle,
+.billTitleLeft {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.HotRecommendTitle,
+.newAlbumTitle,
+.billTitle {
+  border-bottom: 2px solid #c10e0c;
+}
+.HottitleLeft {
+  margin-left: 20px;
+}
+.Hoth3 {
+  font-size: 20px;
+  font-weight: 400;
+  color: black;
+}
+.circle {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+.circle::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+  width: 15px;
+  height: 15px;
+  border: 4px solid #c10e0c; /* 圆环边框颜色和粗细 */
+  border-radius: 50%; /* 变成圆形 */
+  background: transparent; /* 中心透明 */
+  box-sizing: border-box;
+}
+
+//line分割线样式
+.line {
+  margin: 0 10px;
+  color: #ccc;
+}
+
+//热门推荐歌单内容
+.HotRecommendContent {
+  margin-top: 20px;
+  .HotRecommendContentList {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    .HotRecommendContentItem {
+      width: 140px;
+      height: 204px;
+      margin: 0 10px 30px 10px;
+      cursor: pointer;
+      position: relative;
+      .HotRecommendContentItem,
+      .HotRecContimgBox {
+        width: 140px;
+        height: 140px;
+        position: relative;
+        border: 1px solid rgb(171, 165, 165);
+        .Hota {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+        }
+        .HotRecContimgBoximg {
+          width: 100%;
+          height: 100%;
+          object-fit: fill;
+        }
+      }
+      .Hotdec {
+        margin: 8px 0 3px;
+        font-size: 14px;
+        color: black;
+        line-height: 20px;
+      }
+      .HotCoverbox {
+        position: absolute;
+        bottom: 60px;
+        left: 2px;
+        width: 100%;
+        height: 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: linear-gradient(
+          to right,
+          rgba(64, 63, 63, 0),
+          rgba(50, 46, 46, 0.8)
+        );
+        .HotCoverleft {
+          margin-left: 10px;
+          .HotPlayCount {
+            color: rgb(206, 201, 201);
+            font-size: 12px;
+          }
+        }
+        .HotRecomstartbtn {
+          margin-right: 10px;
+          opacity: 0.5;
+        }
+      }
+    }
+  }
+}
+
+// 新碟上架
+.newAlbumBox {
+  margin-top: 20px;
+  .newAlbumContent {
+    width: 100%;
+    margin-top: 20px;
+    box-sizing: border-box;
+    .newAlbumContentListbox::-webkit-scrollbar {
+      display: none;
+    }
+    .newAlbumContentListbox {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow: hidden;
+      justify-content: space-between;
+      align-items: center;
+      overflow-x: scroll;
+      position: relative;
+      .newAlbumContentItem {
+        width: 140px;
+        height: 204px;
+        margin: 0 10px 30px 10px;
+        cursor: pointer;
+        position: relative;
+        flex: 0 0 auto;
+        .newAlbumContentItem,
+        .newAlbumContentItemBox {
+          width: 120px;
+          height: 120px;
+          position: relative;
+          border: 1px solid rgb(171, 165, 165);
+          .nweAlbumimg {
+            width: 100%;
+            height: 100%;
+            object-fit: fill;
+          }
+          .spriteIcon {
+            position: absolute;
+            top: -3px;
+            right: 10px;
+            background-image: url("../../../../assets/img/coverall.png");
+            background-position: -121px -849px;
+            width: 160px;
+            height: 122px;
+          }
+        }
+        .newAlbumdecbox {
+          max-width: 200px;
+          margin: 8px 0 3px;
+          font-size: 14px;
+          color: black;
+          line-height: 20px;
+          .newAblumsingersname {
+            font-size: 12px;
+            font-weight: 500;
+            opacity: 0.5;
+          }
+          .newAblumsongsname,
+          .newAblumsingersname {
+            width: 130px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+          }
+        }
+      }
+    }
+  }
+}
+
+//榜单
+.billBox {
+  margin-top: 20px;
+  .billContent {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fafafa;
+    .billContentItem {
+      width: 230px;
+      margin: 0 10px 20px 10px;
+      cursor: pointer;
+      position: relative;
+      .billimgtop {
+        width: 120px;
+        height: 100px;
+        margin: 10px auto;
+        .billimg {
+          width: 100%;
+          height: 100%;
+          object-fit: fill;
+        }
+      }
+      .billsongslistbox {
+        width: 100%;
+        .billsongsItems {
+          width: 100%;
+          height: 30px;
+          text-align: center;
+          line-height: 30px;
+          color: black;
+          font-size: 13px;
+
+          .textwrapper {
+            width: 50%;
+            display: inline-block; /* 让 div 宽度自适应内容 */
+            text-align: left; /* 文字左对齐 */
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            color: #5a5757;
+            transition: all 0.5s ease;
+          }
+          .textwrapper:hover{
+            color:black;
+            transform: scale(1.1);
+          }
+        }
+      }
+    }
+    .billsongsItems {
+      counter-increment: item; /* 计数器递增 */
+      position: relative; /* 方便定位数字 */
+      padding-left: 25px; /* 给数字留出空间 */
+    }
+
+    .billsongsItems::before {
+      content: counter(item) ". "; /* 显示数字和点 */
+      position: absolute;
+      left: 40px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-weight: bold;
+      color: #504f4f;
+    }
+  }
+}
